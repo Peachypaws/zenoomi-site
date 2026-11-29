@@ -87,6 +87,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(245,240,232,
 .final-cta .btn-primary{padding:18px 36px;font-size:17px}
 .final-cta p.cta-note{font-size:12px;color:var(--text-muted);margin:12px 0 0}
 
+/* FOLLOW */
+.follow{text-align:center;padding:48px 40px;border-top:1px solid var(--border);max-width:1200px;margin:0 auto}
+.follow .section-label{margin-bottom:18px}
+.follow-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.follow-links a{display:inline-flex;align-items:baseline;gap:8px;background:var(--cream-light);border:1px solid var(--border);border-radius:999px;padding:10px 20px;font-size:15px;font-weight:600;color:var(--text-primary);text-decoration:none;transition:border-color 0.2s,color 0.2s}
+.follow-links a span{font-weight:400;color:var(--text-muted)}
+.follow-links a:hover{border-color:var(--teal);color:var(--teal)}
+
 footer{border-top:1px solid var(--border);padding:32px 40px;display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:0 auto;gap:16px}
 .footer-left{font-size:12px;color:var(--text-muted)}
 .footer-left a{color:var(--text-muted);text-decoration:none}
@@ -107,6 +115,9 @@ footer{border-top:1px solid var(--border);padding:32px 40px;display:flex;justify
   .trust{padding:60px 16px}
   .story blockquote{font-size:23px}
   .final-cta{padding:60px 16px}
+  .follow{padding:40px 16px}
+  .follow-links{flex-direction:column;align-items:stretch;max-width:320px;margin:0 auto}
+  .follow-links a{justify-content:center}
   footer{flex-direction:column;text-align:center;padding:24px 16px}
 }
 </style>
@@ -211,6 +222,16 @@ footer{border-top:1px solid var(--border);padding:32px 40px;display:flex;justify
     <p>Zenoomi is in beta on iPhone. It's free.</p>
     <a href="https://testflight.apple.com/join/KkFRMHMc" class="btn-primary">Join the beta</a>
     <p class="cta-note">Opens TestFlight. Requires iPhone with iOS 16 or later.</p>
+  </div>
+</section>
+
+<!-- FOLLOW -->
+<section class="follow" aria-label="Follow Zenoomi">
+  <div class="section-label">Follow along</div>
+  <div class="follow-links">
+    <a href="https://www.instagram.com/zenoomiapp/" target="_blank" rel="noopener">Instagram <span>@zenoomiapp</span></a>
+    <a href="https://www.tiktok.com/@zenoomi6" target="_blank" rel="noopener">TikTok <span>@zenoomi6</span></a>
+    <a href="https://www.facebook.com/profile.php?id=61589071566653" target="_blank" rel="noopener">Facebook <span>Mitch Zenoomi</span></a>
   </div>
 </section>
 
